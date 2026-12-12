@@ -34,6 +34,8 @@ gogo running
 
 디버거는 `.vscode/launch.json`의 `gogo start` 설정을 쓴다. 프로그램은 `src`이고 인자는 `start gogo.json`이다.
 
+코드는 `src` 아래에 둔다. `src/api`는 포켓베이스와 같은 JSON API, `src/web`은 관리 화면, `src/service`는 데이터 처리, `src/model`은 Postgres 연결과 저장 타입이다. 호출은 `api`에서 `service`, `service`에서 `model`로 간다.
+
 ## 설정
 
 설정 파일은 JSON이다. 주석은 쓰지 않는다. 항목은 아래에만 적는다.
