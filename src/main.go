@@ -13,7 +13,7 @@ import (
 	"syscall"
 	"time"
 
-	"gogo/internal/config"
+	"gogo/src/internal/config"
 )
 
 const pidFileName = ".gogo.pid"

@@ -32,7 +32,7 @@ gogo running
 
 `start` 뒤의 인자가 설정 파일 경로다. 저장소에 있는 예시는 `gogo.json`이다. 다른 경로를 넘겨도 된다. 파일이 없으면 기동이 실패한다.
 
-디버거는 `.vscode/launch.json`의 `gogo start` 설정을 쓴다. 프로그램은 모듈 루트이고 인자는 `start gogo.json`이다.
+디버거는 `.vscode/launch.json`의 `gogo start` 설정을 쓴다. 프로그램은 `src`이고 인자는 `start gogo.json`이다.
 
 ## 설정
 
